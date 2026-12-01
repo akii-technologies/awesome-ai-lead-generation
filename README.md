@@ -106,6 +106,7 @@ Lead generation is being transformed by AI. This list covers everything from AI-
 - [ZoomInfo](https://www.zoominfo.com/) - The largest B2B data platform. Intent signals, org charts, technographics, 100M+ contacts. `SaaS` `Paid`
 - [Demandbase](https://www.demandbase.com/) - Account-based marketing with AI-powered intent scoring and account identification. `SaaS` `Paid`
 - [CommonRoom](https://www.commonroom.io/) - AI-powered customer intelligence. Captures signals from community, social, product, and CRM. `SaaS` `Freemium`
+- [Revenue Scout](https://revenuescout.ai/) - Finds public social media posts with buying intent, shows why each lead matches an offer, and drafts replies for manual review and posting. `SaaS` `Freemium`
 - [Warmly](https://www.warmly.ai/) - Identifies anonymous website visitors and reveals buying intent in real-time. `SaaS` `Freemium`
 
 ## CRM Intelligence
